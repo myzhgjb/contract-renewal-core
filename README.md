@@ -218,7 +218,7 @@ env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY mvn -B test
 从图里能看到：
 
 - 华泰电气处于「续签审批」节点，30 天预警、客户意向「明确续签」；
-- 审批卡片显示审批号 `AP-1220d6ad`、续签条款「金额下调 3% 至 1,435,600 元」、检查点 #6；
+- 审批卡片显示审批号 `AP-122083dd`、续签条款「金额下调 3% 至 1,435,600 元」、检查点 #6；
 - 检查点时间线完整覆盖 create → enter_reminding → round_reminder → follow_up → enter_negotiating → submit_renewal → approval_pending；
 - 审计日志里能看到谁在什么时候提交了审批。
 
