@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>合同到期续签跟踪 · 长任务 Agent 工作台</title>
+    <link rel="stylesheet" href="/style.css"/>
+</head>
+<body>
+
+<header class="topbar">
+    <div class="brand">
+        <div class="logo">CR</div>
+        <div class="brand-text">
+            <h1>合同到期续签跟踪</h1>
+            <p>90/60/30/7 天分级预警 · 多轮跟进 · 续签审批 · 幂等生成新合同</p>
+        </div>
+    </div>
+    <div class="top-actions">
+        <span class="pill" id="todayBadge">今天 --</span>
+        <span class="pill pill-ok" id="cpBadge">检查点 --</span>
+        <button class="btn primary" id="btnSweep">每日扫描</button>
+        <button class="btn ghost" id="btnDemo">一键演示</button>
+        <button class="btn ghost" id="btnReset">重置演示</button>
+    </div>
+</header>
+
+<main>
+    <section class="kpis" id="kpis"></section>
+
+    <section class="panel" id="calendarPanel">
+        <div class="panel-head">
+            <h2>到期日历 · 90 天视窗</h2>
+            <span class="sub" id="calendarSub">加载中…</span>
+        </div>
+        <div class="gantt" id="gantt"></div>
+    </section>
+
+    <div class="layout" style="margin-top:16px">
+        <aside class="panel">
+            <div class="panel-head">
+                <h2>待续签合同</h2>
+                <span class="sub" id="listCount"></span>
+            </div>
+            <div class="item-list" id="contractList">
+                <div class="empty">还没有合同，点右上角「一键演示」生成 6 份</div>
+            </div>
+        </aside>
+
+        <section class="panel detail-panel" id="detail">
+            <div class="empty big">
+                <div class="empty-icon">◷</div>
+                <p>选择左侧合同查看预警档位、跟进轮次与续签审批</p>
+            </div>
+        </section>
+    </div>
+</main>
+
+<div class="toast" id="toast"></div>
+<script src="/app.js"></script>
+</body>
+</html>
